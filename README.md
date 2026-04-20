@@ -1,7 +1,8 @@
-#
-
-
 # Mock, Stub o Spy en Kotlin
+
+Antes de empezar, recuerda que el objetivo es realizar la práctica aqui enlazada:
+- [pŕactica](#ejercicio-propuesto)
+- [preguntas](#preguntas)
 
 Este proyecto usa `Kotest` y `MockK` para probar un servicio de cambio de divisas. Antes de escribir pruebas, conviene tener clara la diferencia entre tres dobles de prueba muy habituales: `stub`, `spy` y `mock`.
 
@@ -262,9 +263,9 @@ Empieza siempre por el doble más simple que permita expresar bien la prueba:
 
 Eso suele producir tests más claros, más mantenibles y menos frágiles.
 
-## Ejercicio Propuesto: Batería de Pruebas para `ExchangeService`
+## Ejercicio Propuesto
 
-El ejercicio consiste en diseñar una batería de pruebas desde cero, a partir de la especificación del servicio y aplicando clases de equivalencia y selección consciente de dobles de prueba.
+El ejercicio consiste en diseñar una batería de pruebas para `ExchangeService` desde cero, a partir de la especificación del servicio y aplicando clases de equivalencia y selección consciente de dobles de prueba.
 
 siguiendo el estilo de `DescribeSpec` de `Kotest` y usando `MockK` para los dobles.
 
@@ -397,7 +398,7 @@ Las preguntas están formuladas para que **mires tu propio código**, justifique
 > En cada respuesta debes incluir **enlaces permanentes (permalinks) al código** donde se evidencie lo que explicas (tests concretos, configuraciones, uso de mocks, etc.).
 
 
-#### 🔹 CE b) Se han definido casos de prueba
+#### 🔹 1) CE b) Se han definido casos de prueba
 
 **Pregunta:**
 
@@ -410,7 +411,7 @@ Identifica **al menos 3 casos de prueba de tu batería** y explica:
 Incluye enlaces a los tests correspondientes.
 
 
-#### 🔹 CE f) Se han efectuado pruebas unitarias de clases y funciones
+#### 🔹 2) CE f) Se han efectuado pruebas unitarias de clases y funciones
 
 **Pregunta:**
 
@@ -425,7 +426,7 @@ Justifica por qué este test cumple con el concepto de prueba unitaria según el
 Incluye enlace al test.
 
 
-#### 🔹 CE g) Se han implementado pruebas automáticas
+#### 🔹 3) CE g) Se han implementado pruebas automáticas
 
 **Pregunta:**
 
@@ -441,7 +442,7 @@ Incluye enlace a:
 * ejecución de tests
 
 
-#### 🔹 CE h) Se han documentado las incidencias detectadas
+#### 🔹 4) CE h) Se han documentado las incidencias detectadas
 
 **Pregunta:**
 
@@ -456,7 +457,7 @@ Relaciona esto con la importancia de documentar incidencias en el proceso de pru
 Incluye enlace al test implicado.
 
 
-#### 🔹 CE i) Se han utilizado dobles de prueba para aislar los componentes durante las pruebas
+#### 🔹 5) CE i) Se han utilizado dobles de prueba para aislar los componentes durante las pruebas
 
 **Pregunta:**
 
